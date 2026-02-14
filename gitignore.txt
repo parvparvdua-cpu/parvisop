@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# User data
+users.json
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db

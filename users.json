@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": "1770908142732",
+      "name": "Parv Dua",
+      "email": "parvparvdua@gmail.com",
+      "password": "Parv2525",
+      "createdAt": "2026-02-12T14:55:42.732Z"
+    },
+    {
+      "id": "1770908481219",
+      "name": "sex",
+      "email": "parv@gmail.com",
+      "password": "abcdefgh",
+      "createdAt": "2026-02-12T15:01:21.219Z"
+    },
+    {
+      "id": "1770908653450",
+      "name": "s",
+      "email": "s@gmail.com",
+      "password": "ssssss",
+      "createdAt": "2026-02-12T15:04:13.450Z"
+    }
+  ]
+}

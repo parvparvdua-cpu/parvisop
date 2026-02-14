@@ -1,0 +1,17 @@
+{
+  "name": "auth-backend-plaintext",
+  "version": "1.0.0",
+  "description": "Authentication backend WITHOUT encryption (NOT SECURE - FOR TESTING ONLY)",
+  "main": "server-plaintext.js",
+  "scripts": {
+    "start": "node server-plaintext.js",
+    "dev": "nodemon server-plaintext.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
